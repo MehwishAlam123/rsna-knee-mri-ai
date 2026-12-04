@@ -6,7 +6,7 @@ A deep learning project where medical imaging meets real-world constraints: pred
 
 This project builds an end-to-end machine learning pipeline that reads raw knee MRI scans (DICOM format) and predicts the probability of 12 conditions, including ACL tears, meniscus tears, osteoarthritis, joint effusion, and fractures. It reflects my approach to learning through hands-on experience: starting with a simple working baseline, then improving it step by step, and solving the real data and platform problems that come up along the way.
 
-This is my second AI/ML project, building on the fundamentals from my first one (a hybrid Minimax + Random Forest tic-tac-toe predictor).
+
 
 ## Results
 
